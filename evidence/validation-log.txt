@@ -1,0 +1,57 @@
+PASS renders/A-colour.png 864x1280
+PASS renders/A-silhouette.png 864x1280
+PASS renders/A-grayscale.png 864x1280
+PASS renders/A-masked-armour.png 864x1280
+PASS renders/A-masked-weapon.png 864x1280
+PASS renders/A-64px.png exactly 64 high  (43, 64)
+PASS renders/B-colour.png 864x1280
+PASS renders/B-silhouette.png 864x1280
+PASS renders/B-grayscale.png 864x1280
+PASS renders/B-masked-armour.png 864x1280
+PASS renders/B-masked-weapon.png 864x1280
+PASS renders/B-64px.png exactly 64 high  (43, 64)
+PASS renders/C-colour.png 864x1280
+PASS renders/C-silhouette.png 864x1280
+PASS renders/C-grayscale.png 864x1280
+PASS renders/C-masked-armour.png 864x1280
+PASS renders/C-masked-weapon.png 864x1280
+PASS renders/C-64px.png exactly 64 high  (43, 64)
+PASS renders/lineup-ABC.png exists
+PASS renders/lineup-classes.png exists
+PASS renders/axe-vs-greatsword.png exists
+PASS renders/axe-vs-greatsword-weapons-only.png exists
+PASS renders/before-after-v1-v2.png exists
+PASS renders/silhouette-strip-ABC.png exists
+PASS renders/64px-strip-ABC.png exists
+PASS renders/shield-warrior-colour.png exists
+PASS renders/blue-hat-colour.png exists
+PASS renders/A-v1-colour.png exists
+PASS renders/A-v1-64px.png exists
+PASS A grayscale R=G=B everywhere
+PASS A silhouette pure black on transparent  opaque=224838
+PASS B grayscale R=G=B everywhere
+PASS B silhouette pure black on transparent  opaque=231517
+PASS C grayscale R=G=B everywhere
+PASS C silhouette pure black on transparent  opaque=207136
+PASS label present: PROPOSED
+PASS label present: UNKNOWN
+PASS label present: CANDIDATE
+PASS label present: 2009
+PASS label present: m_gaxe44
+PASS label present: m_gswd08
+PASS label present: m_gswd09
+PASS label present: R02-E03
+PASS label present: R02-E05
+PASS label present: R02-E10
+PASS label present: R02-E11
+PASS label present: R02-E18
+PASS label present: R02-E24
+PASS label present: R02-E31
+PASS HTML has no external refs (offline single file)
+PASS HTML embeds base64 images
+PASS no un-negated forbidden claims  []
+PASS CANDIDATE gate passes on deliverables
+PASS NEGATIVE CONTROL: upgraded CANDIDATE fails gate
+PASS NEGATIVE CONTROL: HK-original claim fails gate
+
+55 PASS / 0 FAIL

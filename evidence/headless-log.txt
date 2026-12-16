@@ -1,0 +1,4 @@
+64px mode measured: {"rendered":64,"natural":64,"zoomH":256}
+console errors: 0 []
+external requests: 0 []
+broken images: 0 / 16
